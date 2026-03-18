@@ -1,0 +1,36 @@
+/* Background gradient for the homepage */
+.home-bg {
+  background: linear-gradient(120deg, #f8f9fa 0%, #e9ecef 50%, #f1f3f5 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Section cards with subtle shadow */
+.section-card {
+  padding: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.section-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+}
+
+/* Hover effect for other cards */
+.hover-shadow {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.hover-shadow:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.2);
+}
+
+/* Navbar search input */
+.navbar .form-control {
+  border-radius: 50px;
+}
+
+/* Footer links hover */
+footer ul li:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}

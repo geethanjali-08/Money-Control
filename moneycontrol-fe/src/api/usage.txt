@@ -1,0 +1,40 @@
+import { sendSignedRequest } from "../api/deviceApi";
+
+// Default POST
+async function updateProfile() {
+  const response = await sendSignedRequest(
+    "http://localhost:8000/update-profile/",
+    { name: "Akash" }
+  );
+  console.log(response);
+}
+
+// GET request
+async function getUserData() {
+  const response = await sendSignedRequest(
+    "http://localhost:8000/protected/",
+    { detail: "full" },
+    "GET"
+  );
+  console.log(response);
+}
+
+// PUT request
+async function updateSettings() {
+  const response = await sendSignedRequest(
+    "http://localhost:8000/settings/",
+    { theme: "dark" },
+    "PUT"
+  );
+  console.log(response);
+}
+
+// DELETE request
+async function deleteAccount() {
+  const response = await sendSignedRequest(
+    "http://localhost:8000/delete-account/",
+    { reason: "no longer needed" },
+    "DELETE"
+  );
+  console.log(response);
+}

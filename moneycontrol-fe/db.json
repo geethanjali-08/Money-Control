@@ -1,0 +1,66 @@
+{
+  "indices": [
+    {"ticker":"SENSEX","name":"Sensex","value":61000,"change":120,"changePercent":0.2},
+    {"ticker":"NIFTY","name":"Nifty 50","value":18200,"change":50,"changePercent":0.27},
+    {"ticker":"BANKNIFTY","name":"Bank Nifty","value":42000,"change":-150,"changePercent":-0.36},
+    {"ticker":"DOW","name":"Dow Jones","value":34500,"change":300,"changePercent":0.88},
+    {"ticker":"NASDAQ","name":"Nasdaq","value":13600,"change":-120,"changePercent":-0.88},
+    {"ticker":"FTSE","name":"FTSE 100","value":7600,"change":20,"changePercent":0.26},
+    {"ticker":"NIKKEI","name":"Nikkei 225","value":32000,"change":150,"changePercent":0.47}
+  ],
+  "marketMovers": {
+    "gainers":[
+      {"ticker":"RELIANCE","price":2300,"change":2.5},
+      {"ticker":"TCS","price":3500,"change":1.8},
+      {"ticker":"INFY","price":1600,"change":1.2},
+      {"ticker":"HDFCBANK","price":1550,"change":1.1},
+      {"ticker":"ICICIBANK","price":920,"change":0.9}
+    ],
+    "losers":[
+      {"ticker":"ADANIPORTS","price":740,"change":-2.1},
+      {"ticker":"ONGC","price":150,"change":-1.7},
+      {"ticker":"BPCL","price":420,"change":-1.5},
+      {"ticker":"MARUTI","price":8400,"change":-1.2},
+      {"ticker":"ITC","price":310,"change":-1.0}
+    ],
+    "active":[
+      {"ticker":"RELIANCE","price":2300,"change":2.5},
+      {"ticker":"TCS","price":3500,"change":1.8},
+      {"ticker":"INFY","price":1600,"change":1.2},
+      {"ticker":"ADANIPORTS","price":740,"change":-2.1},
+      {"ticker":"ONGC","price":150,"change":-1.7}
+    ]
+  },
+  "news": {
+    "articles":[
+      {"title":"Sensex hits new high","url":"#","publishedAt":"2025-10-02T09:00:00Z","imageUrl":"https://via.placeholder.com/150","description":"Market sentiment is bullish today."},
+      {"title":"Nifty 50 gains 50 points","url":"#","publishedAt":"2025-10-02T08:30:00Z","imageUrl":"https://via.placeholder.com/150","description":"Nifty shows steady growth."},
+      {"title":"Bank Nifty falls 150 points","url":"#","publishedAt":"2025-10-02T08:00:00Z","imageUrl":"https://via.placeholder.com/150","description":"Banking sector under pressure."}
+    ]
+  },
+  "watchlist":[
+    {"ticker":"RELIANCE","price":2300,"change":2.5},
+    {"ticker":"TCS","price":3500,"change":1.8},
+    {"ticker":"INFY","price":1600,"change":1.2},
+    {"ticker":"HDFCBANK","price":1550,"change":1.1},
+    {"ticker":"ICICIBANK","price":920,"change":0.9}
+  ],
+  "portfolio":{
+    "totalValue":500000,
+    "dailyPL":2500,
+    "allocation":[
+      {"ticker":"RELIANCE","percentage":30},
+      {"ticker":"TCS","percentage":20},
+      {"ticker":"INFY","percentage":15},
+      {"ticker":"HDFCBANK","percentage":20},
+      {"ticker":"ICICIBANK","percentage":15}
+    ]
+  },
+  "trending":[
+    {"ticker":"RELIANCE","price":2300},
+    {"ticker":"TCS","price":3500},
+    {"ticker":"INFY","price":1600},
+    {"ticker":"HDFCBANK","price":1550},
+    {"ticker":"ICICIBANK","price":920}
+  ]
+}
