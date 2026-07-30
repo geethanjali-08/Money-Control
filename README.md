@@ -230,7 +230,3 @@ This project was developed as part of a college academic project to demonstrate 
 ## 📄 License
 
 This project is developed for educational and learning purposes only.
-
-```
-
-This README matches the structure of your ZIP (React + Vite frontend, JSON Server backend, and LSTM stock prediction module) and is suitable for a college project submission or GitHub repository.
